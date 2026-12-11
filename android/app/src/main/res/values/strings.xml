@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">TaskManagement</string>
-    <string name="title_activity_main">TaskManagement</string>
+    <string name="app_name">ManagementTask</string>
+    <string name="title_activity_main">ManagementTask</string>
     <string name="package_name">com.taskmanagement.app</string>
     <string name="custom_url_scheme">com.taskmanagement.app</string>
 </resources>

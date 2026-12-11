@@ -1,6 +1,6 @@
 <template>
   <ion-app>
-    <ion-page class="kampus-page" :style="customBgStyle">
+    <ion-page class="management-page" :style="customBgStyle">
       <!-- Navbar Header -->
       <ion-header class="ion-no-border navbar-custom">
         <ion-toolbar class="transparent-toolbar">
@@ -720,7 +720,7 @@ const formatTanggal = (isoDate: string) => {
 
 <style scoped>
 /* Base Setup Yellow & White Theme */
-.kampus-page {
+.management-page {
   --background: #09090b;
   color: #ffffff;
   font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
