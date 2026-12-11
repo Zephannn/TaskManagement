@@ -6,7 +6,7 @@
         <ion-toolbar class="transparent-toolbar">
           <ion-title class="app-title">
             <ion-icon :icon="sparklesOutline" class="title-icon" />
-            <span>Kampus<span class="highlight">Task</span></span>
+            <span>Management<span class="highlight">Task</span></span>
           </ion-title>
 
           <ion-buttons slot="end">
@@ -412,9 +412,9 @@ interface BgOption {
   style: Record<string, string>;
 }
 
-const STORAGE_KEY = 'kampus_task_data_v1';
-const BG_STORAGE_KEY = 'kampus_task_bg_v1';
-const USER_STORAGE_KEY = 'kampus_task_user_v1';
+const STORAGE_KEY = 'management_task_data_v1';
+const BG_STORAGE_KEY = 'management_task_bg_v1';
+const USER_STORAGE_KEY = 'management_task_user_v1';
 
 const daftarTugas = ref<Tugas[]>([]);
 const filterAktif = ref<'semua' | 'belum' | 'selesai'>('semua');
